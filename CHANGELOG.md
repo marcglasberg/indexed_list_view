@@ -1,3 +1,7 @@
+## 4.0.2
+
+* Remove the deprecated Material import; use the existing Flutter widgets and rendering APIs. Indexed scrolling behavior is unchanged.
+
 ## 4.0.1
 
 * Sponsored by [MyText.ai](https://mytext.ai)

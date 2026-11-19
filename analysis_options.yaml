@@ -8,6 +8,8 @@ analyzer:
     missing_return: warning
     # allow having TODOs in the code
     todo: ignore
+  exclude:
+    - build/**
 
 # Rules are in the same order (alphabetically) as documented at http://dart-lang.github.io/linter/lints
 # and https://github.com/dart-lang/linter/blob/master/example/all.yaml
@@ -122,7 +124,6 @@ linter:
     # Null checks aren't required in ==() operators
     # pedantic: enabled
     # https://dart-lang.github.io/linter/lints/avoid_null_checks_in_equality_operators.html
-    - avoid_null_checks_in_equality_operators
 
     # Good APIs don't use ambiguous boolean parameters. Instead use named parameters
     # https://dart-lang.github.io/linter/lints/avoid_positional_boolean_parameters.html
